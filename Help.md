@@ -1,3 +1,15 @@
+# Table of contents #
+* [Controls](#controls)
+    * [Main screen](#main-screen)
+    * [File explorer](#file-explorer)
+    * [Queue](#queue)
+    * [Bookmarks](#bookmarks)
+* [Search](#search)
+* [Seek/restore track position](#seekrestore-track-position)
+* [Album art](#album-art)
+* [Granting volume button longpress permission](#granting-volume-button-longpress-permission)
+* [Troubleshooting](#troubleshooting)
+
 # Controls #
 ## Main screen ##
 * _Swipe from left_ = show queue
