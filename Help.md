@@ -45,7 +45,7 @@ Restore time is saved only for one track. It is saved when notification closes o
 Album art priority: embedded artwork (tags) > Folder.png > Folder.jpg > Folder.jpeg.
 
 # Granting volume button longpress permission #
-This feature is based on [skipTrackLongPressVolume project](https://github.com/Cilenco/skipTrackLongPressVolume).
+This feature is based on [skipTrackLongPressVolume project](https://github.com/Cilenco/skipTrackLongPressVolume). It only works for Oreo or later versions (API 27+).
 
 For something that should be a default feature it's a lot of hassle to achieve. You need to grant a permission via [adb](https://developer.android.com/studio/command-line/adb):
 
