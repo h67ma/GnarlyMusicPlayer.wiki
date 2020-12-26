@@ -14,34 +14,34 @@
 * _Swipe from left_ = show queue
 * _Swipe from right_ = show bookmarks
 
+## Main menu ##
+* _Search_ - search current directory (with one level of subdirs)
+* _Seek/restore track position_ - open seek/restore dialog (playback service must be running)
+* _Settings_ - open settings activity
+
 ## File explorer ##
 * _Directory press_ = open directory
-* _Directory longpress_ = add all tracks from directory to queue (not including subdirs)
-* _Track press_ = add to queue
-* _Track longpress_ = add to queue and play
+* _Directory/playlist longpress_ = add all tracks from directory/playlist at the end of queue (not including subdirs)
+* _Track press_ = add to queue at the end
+* _Track longpress_ = open track context menu
 * _Back_ = go to parent directory
 
 ## Queue ##
 * _Inactive track press_ = play
-* _Active item press_ = control playback (play/pause)
+* _Active item press_ = play/pause
 * _Swipe right on item_ = remove track from queue
 * _Press and drag four-line icon_ = reorder track
+* _Longpress track_ = open track context menu
 
 ## Bookmarks ##
 * _Press bookmark_ = navigate to bookmark location
-* _Swipe left on item_ = remove bookmarks
+* _Swipe left on item_ = remove bookmark
 * _Press and drag four-line icon_ = reorder bookmark
-* _Storage devices_ button opens available storage devices (e.g. internal storage, sd card, pendrive)
-* _Add current dir_ button adds currently opened directory to bookmarks list
-
-# Search #
-Search is context-aware and only searches the currently opened directory, including one level of subdirectories.
+* _Storage devices button_ = open available storage devices (e.g. internal storage, sd card, pendrive)
+* _Add current dir button_ = add currently opened directory to bookmarks list
 
 # Seek/restore track position #
 Restore time is saved only for one track. It is saved when notification closes or on manual track switch. Time is not saved when track is 30 seconds or more from beginning or end.
 
 # Album art #
 Album art priority: embedded artwork (tags) > Folder.png > Folder.jpg > Folder.jpeg.
-
-# Troubleshooting #
-* If the playback sometimes stops when a track ends with screen off, and resumes when device is awoken, this might be fault of overly aggressive power management. App uses a wakelock, but it doesn't help much. Disabling "battery optimization" for this app might help (do this in device settings)
