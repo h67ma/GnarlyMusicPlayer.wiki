@@ -33,4 +33,8 @@
 Restore time is saved only for one track. It is saved when notification closes or on manual track switch. Time is not saved when track is 30 seconds or more from beginning or end.
 
 # Album art #
-Album art priority: embedded artwork (tags) > Folder.png > Folder.jpg > Folder.jpeg.
+Album art priority: embedded artwork (tags) > Folder.* > Artist.* (only graphical files).
+
+# Bluetooth popping workaround #
+
+Popping/cracking sounds are sometimes produced when the phone is connected to a Bluetooth receiver but haven't played any audio in a while. Bluetooth enters some kind of power saving mode and when the audio comes back, a loud popping sound can be heard, potentially also damaging audio equipment connected to the receiver. If you are experiencing this problem, try enabling the Bluetooth popping workaround in app's settings. The workaround is to play a silent track on repeat when no actual audio is playing. The extra "silent" audio player ignores audio focus, so audio from other apps can be played freely.
